@@ -1,0 +1,4 @@
+# Keep the batch script in Windows line endings on every platform; cmd.exe needs them.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.md text eol=lf
